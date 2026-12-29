@@ -9,4 +9,4 @@ pyparsing==2.1.5
 pystan==2.17.1.0
 PyYAML>=3.13
 six
-uproot==2.8.13
+uproot==5.7.5
